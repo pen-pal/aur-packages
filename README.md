@@ -7,6 +7,7 @@ PKGBUILDs for the [Arch User Repository](https://aur.archlinux.org/packages?K=pe
 | Package | Upstream | Description |
 |---|---|---|
 | [agentcore-cli-bin](https://aur.archlinux.org/packages/agentcore-cli-bin) | [aws/agentcore-cli](https://github.com/aws/agentcore-cli) | Create, develop and deploy agents to Amazon Bedrock AgentCore |
+| [archon-cli-bin](https://aur.archlinux.org/packages/archon-cli-bin) | [coleam00/Archon](https://github.com/coleam00/Archon) | Harness builder for AI coding: deterministic, repeatable agent workflows (CLI) |
 | [artex-bin](https://aur.archlinux.org/packages/artex-bin) | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | AI autonomous penetration testing system with a web UI (server, skills and browser clients) |
 | [caveman-bin](https://aur.archlinux.org/packages/caveman-bin) | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | Make AI coding agents talk like cavemen, plus local context and guidance |
 | [ctfkit](https://aur.archlinux.org/packages/ctfkit) | [compliancetf/ctfkit](https://github.com/compliancetf/ctfkit) | Run the same Terraform and OpenTofu compliance checks across pipelines |

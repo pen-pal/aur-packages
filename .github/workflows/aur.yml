@@ -59,6 +59,7 @@ jobs:
           - { pkg: paccor-bin, upstream: nsacyber/paccor, check: paccor --help }
           - { pkg: func-e, upstream: tetratelabs/func-e, check: func-e --version }
           - { pkg: agentcore-cli-bin, upstream: aws/agentcore-cli, check: agentcore --version }
+          - { pkg: archon-cli-bin, upstream: coleam00/Archon, check: archon version }
           # Loads taskcat's config schema: catches dependency breakage that --version would not.
           - pkg: taskcat
             upstream: aws-ia/taskcat
