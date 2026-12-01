@@ -58,7 +58,7 @@ Cloudflare redeploys it from this repo when `trigger/` changes on `main`. Secret
 
 ## Adding a package
 
-1. Create `<pkgname>/` with `PKGBUILD`, `.SRCINFO` (`makepkg --printsrcinfo > .SRCINFO`) and any helper files. Upstream signing keys go in `keys/pgp/<fingerprint>.asc`.
+1. Create `<pkgname>/` with `PKGBUILD`, `.SRCINFO` (`makepkg --printsrcinfo > .SRCINFO`) and any helper files. Upstream signing keys go in `keys/pgp/<fingerprint>.asc`. AUR search keywords go in a `# Keywords: a b c` comment at the top of the PKGBUILD; publishing sets them.
 2. Add it to the matrix in `aur.yml`: `pkg` (folder and AUR name), `upstream` (GitHub repo with releases) and `check` (smoke test command run after install).
 3. On GitHub, watch the upstream repository with **Custom → Releases** so its release emails reach the trigger.
 

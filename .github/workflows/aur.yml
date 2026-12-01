@@ -206,6 +206,16 @@ jobs:
               git -C "$aur" commit -q -s -m "Update to $ver"
               GIT_SSH_COMMAND=$aur_ssh git -C "$aur" push origin HEAD:master
             fi
+            # The AUR keeps keywords outside the PKGBUILD: take them from a "# Keywords:"
+            # comment (read as text, never sourced) and set them on every publish.
+            read -ra kw < <(sed -n 's/^# Keywords: *//p' "$dir/PKGBUILD") || true
+            if (( ${#kw[@]} )); then
+              if printf '%s\n' "${kw[@]}" | grep -qvE '^[a-z0-9][a-z0-9.+_-]*$'; then
+                echo "::warning title=$pkg::keywords not set, separate them with spaces only: ${kw[*]}"
+              else
+                $aur_ssh aur@aur.archlinux.org set-keywords "$pkg" "${kw[@]}"
+              fi
+            fi
 
             cp "$dir/PKGBUILD" "$dir/.SRCINFO" "$pkg/"
             git add "$pkg/PKGBUILD" "$pkg/.SRCINFO"
